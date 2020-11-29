@@ -1,7 +1,7 @@
 # Gameplay
 Cycle is a game where you try to get the most money! You can also get special items and boosts to help you along the way!
 
-The currencies are:
+The [currencies](Currency) are:
 - Money
 - Cycles
 - Ego-Coins
