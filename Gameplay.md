@@ -14,3 +14,13 @@ The social media boosts are:
 - YouTube
 - Twitch
 - Instagram
+
+You can only be on one platform at any time.
+```html
+&buy social-media <name>
+```
+
+To view the names,
+```
+&shop social-media
+```
