@@ -2,6 +2,15 @@
 You can go on Quests to get more cycles. You must complete them in 24 hours.
 
 The quests are:
+- Coin Flipper
+  - Win 2 times in the Lottery
+    - 10 cycles
+- Too Lazy
+  - Buy 10 idle items
+    - 50 cycles
+- A good investment
+  - Buy 10 upgrades
+    - 25 cycles
 - Broken Fingers
   - Code 500 times
     - 500 cycles

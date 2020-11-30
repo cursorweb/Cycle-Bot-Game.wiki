@@ -5,7 +5,7 @@ This is the lore of the Cycle Bot. It will attempt to explain much.
 C created the world, all the good things and bad. However, C quickly fell to the hands of JavaScript, the most versatile and strangest languages. With implicit semicolons and type coercions, JavaScript set out to create the men of the world.
 
 ## Beginning
-First came the Great Ones, they were the most powerful of all coders, and they prospered with their magical items. They created the cheapest and oldest of all currencies, cycles, and they had a huge hoard of them. Because of how easy they are to make, all mint-factories and the remains of the Great Ones still make them today.
+First came the Great Ones, they were the most powerful of all coders, and they prospered with their magical items. They created the cheapest and oldest of all currencies, cycles, and they had a huge hoard of them. Because of how easy they are to make, all mint factories and the remains of the Great Ones still make them today.
 
 ## The Big-Egoed
 Then came the Big-Egoed. They were the most richest and powerful of their time, and probably still today. Their huge egoes generated rare and precious gems never before found. They are the Ego-Coins so precious and heavily taxed.
