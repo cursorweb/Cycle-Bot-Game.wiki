@@ -14,6 +14,7 @@ The social media boosts are:
 - YouTube
 - Twitch
 - Instagram
+- ... And more! Find them out yourself!
 
 You can only be on one platform at any time.
 ```html
