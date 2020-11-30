@@ -12,4 +12,4 @@ Cycles are generated from people upvoting and liking your posts and videos.
 You can spend some of your code to either sell its license for some money, or post it for some cycles.
 
 ## Ego-Coins
-Ego-Coins are the rarest of all currencies. Legend says that only the people with the biggest egos can generate these lumps of internet points.
+Ego-Coins are the rarest of all currencies. Legend says that only the people with the biggest egos can generate these extraterrestrial jewels and gems.
