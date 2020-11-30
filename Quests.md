@@ -2,6 +2,9 @@
 You can go on Quests to get more cycles. You must complete them in 24 hours.
 
 The quests are:
+- Relax Time!
+  - Code 5 times
+    - 1 cycle
 - Coin Flipper
   - Win 2 times in the Lottery
     - 10 cycles
