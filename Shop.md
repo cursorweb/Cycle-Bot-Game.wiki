@@ -19,3 +19,4 @@ These exotic items are sometimes the only way to get specific upgrades (like ego
 
 ## Idle
 These Idle Machines allow you to gain some cycles per minute. They must be bought with money!
+Here are all the shop item

@@ -7,5 +7,5 @@ You can sell items and rights to your code for some money! It's also a good way 
 |Code|0.01|
 
 ```html
-<&sell <itm> | code>
+&sell <itm> | code
 ```
