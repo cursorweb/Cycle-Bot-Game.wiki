@@ -41,3 +41,8 @@ You can also trade items
 &give <user-id> | <user-mention> <item> <amount>?
 ```
 `<amount>` defaults to one
+
+You can also view the items you can buy (in ego-coins).
+```html
+&shop items
+```

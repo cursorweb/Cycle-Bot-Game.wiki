@@ -7,6 +7,7 @@ The commands in this wiki are scattered all about the many pages. This page aims
 |`&shop currency`|View the currencies available (and taxes).|
 |`&shop upgrades`|View the upgrades.|
 |`&shop idle`|View the idle machines.|
+|`&shop items`|View the items. [Read more](Items).|
 |`&shop languages`|View the languages. [Read more](Languages).|
 
 [Read more about the shop](Shop).
