@@ -13,10 +13,12 @@ The commands in this wiki are scattered all about the many pages. This page aims
 |--|--|
 |`&sell <item> <amt?>`|Sells the item amount of times|
 |`&sell code <amt>?`|Sells that many lines of code|
-<<<<<<< HEAD
 |`&convert <type> <target> <amt>?`|Convert `<amt>` (defaults to 1) of `<type>` to `<target>`. [View taxes](Shop#currency)|
-=======
->>>>>>> 26db37fa62f32e5c030f5db0126b21e035cb7cca
+
+## `buy`
+|Command|Description|
+|--|--|
+|`&buy social-media <name>`|View [Social Media](Gameplay) to find out more.|
 
 ## Game
 |Command|Description|

@@ -15,4 +15,4 @@ As you write your program, you write out some text. You can sell your rights to 
 Ego-Coins are the rarest of all currencies. Legend says that only the people with the biggest egos can generate these extraterrestrial jewels and gems.
 
 # Conversions
-You can convert to and from these currencies. However, there are taxes and you can view them [here](Shop#currency)
+You can convert to and from these currencies. However, there are taxes and you can view them [here](Shop#currency).
