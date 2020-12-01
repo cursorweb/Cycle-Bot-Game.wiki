@@ -1,5 +1,5 @@
 # Items
-Items can be sold for Ego-Coins, but they can also be used to give you  boosts.
+Items can be sold for Ego-Coins, but they can also be used to give you boosts.
 
 The items are:
 - Cheap iPhone
@@ -21,3 +21,5 @@ The items are:
 - Object Oriented Classes
 - Pure Function
 - Strange Code
+
+Most items can be bought, but some can't
