@@ -7,3 +7,5 @@ Each time you level up, you gain some upgrades:
   - +5% Money
   - +10% Cycles
   - +15% Text
+
+To view your level, use `&prof` or `&bal` to view yours or someone else's level.

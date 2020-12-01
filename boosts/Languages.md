@@ -1,6 +1,16 @@
 # Languages
 You can learn new languages to get boosts. Languages can be bought depending on level.
 
+Given that you are high enough level to switch to a language, it will cost some cycles.
+```html
+&buy language <language>
+```
+
+And to view the languages:
+```html
+&shop language
+```
+
 ## List of languages
 - JavaScript
 - Ruby
