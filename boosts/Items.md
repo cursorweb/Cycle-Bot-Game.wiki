@@ -21,5 +21,6 @@ The items are:
 - Object Oriented Classes
 - Pure Function
 - Strange Code
+- Swzck's Ego
 
-Most items can be bought, but some can't
+Most items can be bought, but some can't. All can be found just by coding!
