@@ -24,3 +24,20 @@ The items are:
 - Swzck's Ego
 
 Most items can be bought, but some can't. All can be found just by coding!
+
+To use an item,
+```html
+&use <item>
+```
+
+and to sell an item,
+```html
+&sell item <item>?
+```
+`<amount>` defaults to one
+
+You can also trade items
+```html
+&give <user-id> | <user-mention> <item> <amount>?
+```
+`<amount>` defaults to one

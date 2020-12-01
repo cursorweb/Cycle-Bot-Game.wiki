@@ -7,15 +7,18 @@ The commands in this wiki are scattered all about the many pages. This page aims
 |`&shop currency`|View the currencies available (and taxes).|
 |`&shop upgrades`|View the upgrades.|
 |`&shop idle`|View the idle machines.|
+|`&shop languages`|View the languages. [Read more](Languages).|
+
+[Read more about the shop](Shop).
 
 ## `sell`
 |Command|Description|
 |--|--|
-|`&sell <item> <amt?>`|Sells the item amount of times|
+|`&sell <item> <amt>?`|Sells the item amount of times|
 |`&sell code <amt>?`|Sells that many lines of code|
-|`&convert <type> <target> <amt>?`|Convert `<amt>` (defaults to 1) of `<type>` to `<target>`. [View taxes](Shop#currency)|
+|`&convert <type> <target> <amt>?`|Convert `<amt>` (defaults to 1) of `<type>` to `<target>`. [View taxes](Shop#currency).|
 
-[Read more about selling](Sell)
+[Read more about selling](Sell).
 
 ## `buy`
 |Command|Description|

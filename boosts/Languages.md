@@ -8,7 +8,7 @@ Given that you are high enough level to switch to a language, it will cost some 
 
 And to view the languages:
 ```html
-&shop language
+&shop languages
 ```
 
 ## List of languages
