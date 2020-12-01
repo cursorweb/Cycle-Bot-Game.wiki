@@ -16,3 +16,12 @@ Ego-Coins are the rarest of all currencies. Legend says that only the people wit
 
 # Conversions
 You can convert to and from these currencies. However, there are taxes and you can view them [here](Shop#currency).
+
+```html
+&convert <type> <target> <amount>?
+```
+
+You can also view all the types of currency and taxes.
+```html
+&shop currency
+```

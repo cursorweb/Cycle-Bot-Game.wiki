@@ -15,10 +15,14 @@ The commands in this wiki are scattered all about the many pages. This page aims
 |`&sell code <amt>?`|Sells that many lines of code|
 |`&convert <type> <target> <amt>?`|Convert `<amt>` (defaults to 1) of `<type>` to `<target>`. [View taxes](Shop#currency)|
 
+[Read more about selling](Sell)
+
 ## `buy`
 |Command|Description|
 |--|--|
-|`&buy social-media <name>`|View [Social Media](Gameplay) to find out more.|
+|`&buy language <name>`|View [Languages](Languages) to find out more.|
+|`&buy social-media <name>`|View [Social Media](Social-Media) to find out more.|
+|`&buy item <name>`|View [Items](Items) to find out more.|
 
 ## Game
 |Command|Description|
@@ -31,6 +35,6 @@ The commands in this wiki are scattered all about the many pages. This page aims
 ## Other
 |Command|Description|
 |--|--|
-|`&prof`|View your profile|
+|`&prof`|View yours or someone else's profile|
 |`&bal`|View your balance, level, and more from profile|
 |`&inv`|View your inventory|
