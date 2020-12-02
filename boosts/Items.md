@@ -2,6 +2,7 @@
 Items can be sold for Ego-Coins, but they can also be used to give you boosts.
 
 The items are:
+- Ego-Coins
 - Cheap iPhone
 - Samsung
 - Huawei
